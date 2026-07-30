@@ -25,4 +25,6 @@ add_executable(untitled main.cpp
         cmake-build-debug/Testing/Temporary/padikkan.cpp
         cmake-build-debug/Testing/Temporary/in_postfix.cpp
         cmake-build-debug/Testing/Temporary/pr4.cpp
+        cmake-build-debug/Testing/Temporary/stl.cpp
+        cmake-build-debug/Testing/Temporary/Linked_list.cpp
 )
